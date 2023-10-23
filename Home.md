@@ -1,1 +1,5 @@
-Welcome to the TechTrack_23-24 wiki!
+# (Project naam) Tech Track Wiki
+
+Bryan Ortiz Franco | Information Design | Tech Track wiki
+
+(Omschrijving van Project)
