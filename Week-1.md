@@ -25,4 +25,4 @@ Afgelopen maandag hebben we een paar JavaScript-taken gedaan om weer in het ritm
 Op vrijdag kregen we een les over het handmatig creëren van SVG's (Scalable Vector Graphics) met behulp van code, zonder gebruik te maken van visuele hulpmiddelen. Dit is essentieel, aangezien we in deze minor intensief met SVG’s zullen werken. We leerden eerst de basisstructuur van SVG-code kennen, inclusief hoe we deze kunnen wijzigen. Ook werden ons verschillende technieken getoond om met enkel code vormen te creëren. Als praktische oefening pasten we deze kennis toe door een emoji na te maken in een SVG-bestand, puur met code.
 
 ### SVG Opdracht:
-* [Emoji Opdracht](https://codepen.io/bryan-of/pen/VwgZrd)
+* [Emoji Opdracht](https://codepen.io/bryan-of/pen/VwgZrdL)
