@@ -8,20 +8,20 @@
 * [Donderdag Op 2](#)
 * [Weekoverzicht](#)
 
-**[Week 2: De fundament](https://github.com/Bryan-OF/TechTrack_23-24/wiki/Week-2)**
+**[Week 2: Architecture](https://github.com/Bryan-OF/TechTrack_23-24/wiki/Week-2)**
 * [Dinsdag - Op 1](#)
 * [Donderdag - Op 2](#)
 * [Weekoverzicht](#)
 
-**[Week 3: ](https://github.com/Bryan-OF/TechTrack_23-24/wiki/Week-3)**
+**[Week 3: Visualisations](https://github.com/Bryan-OF/TechTrack_23-24/wiki/Week-3)**
 * [Dinsdag - Op 1](#)
 * [Donderdag - Op 2](#)
 * [Weekoverzicht](#)
 
-**[Week 4: ](https://github.com/Bryan-OF/TechTrack_23-24/wiki/Week-4)**
+**[Week 4: Storytelling](https://github.com/Bryan-OF/TechTrack_23-24/wiki/Week-4)**
 
-**[Week 5: ](https://github.com/Bryan-OF/TechTrack_23-24/wiki/Week-5)**
+**[Week 5: Advenced](https://github.com/Bryan-OF/TechTrack_23-24/wiki/Week-5)**
 
-**[Week 6: ](https://github.com/Bryan-OF/TechTrack_23-24/wiki/Week-6)**
+**[Week 6: Assessment](https://github.com/Bryan-OF/TechTrack_23-24/wiki/Week-6)**
 
-** [Reflectie](https://github.com/Bryan-OF/TechTrack_23-24/wiki/Reflectie)
+**[Reflectie](https://github.com/Bryan-OF/TechTrack_23-24/wiki/Reflectie)**
