@@ -1,19 +1,10 @@
 ## Inhoudsopgave |
 
 **[Week 1: Introductie](https://github.com/Bryan-OF/TechTrack_23-24/wiki/Week-1)**
-* [Dinsdag - Op 1](#)
-* [Dinsdag - Op 2](#)
-* [Dinsdag - Op 3](#)
-* [Donderdag Op 1](#)
-* [Donderdag Op 2](#)
 
 **[Week 2: Architecture](https://github.com/Bryan-OF/TechTrack_23-24/wiki/Week-2)**
-* [Dinsdag - Op 1](#)
-* [Donderdag - Op 2](#)
 
 **[Week 3: Visualisations](https://github.com/Bryan-OF/TechTrack_23-24/wiki/Week-3)**
-* [Dinsdag - Op 1](#)
-* [Donderdag - Op 2](#)
 
 **[Week 4: Storytelling](https://github.com/Bryan-OF/TechTrack_23-24/wiki/Week-4)**
 
