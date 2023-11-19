@@ -39,11 +39,16 @@ Tijdens het zoeken naar API's om te gebruiken voor mijn project, kwam ik deze Da
 Dit zijn websites die hun datasets op een visueel aantrekkelijke manier presenteren.
 
 ### _Kwennie Cheng Website_
-[![Screenshot 2023-11-19 at 01 37 2](https://github.com/Bryan-OF/TechTrack_23-24/assets/112858653/20dc4690-d94a-4c75-bd07-2bf39e12b7fa)](https://www.kwenniecheng.com/)
+[![Kwennie Cheng Website](https://github.com/Bryan-OF/TechTrack_23-24/assets/112858653/f2b4a3d0-8833-4faa-b4b8-83228689bd31)](https://www.kwenniecheng.com/)
 
 Kwennie Cheng sprak op de Information Design Conference 2023 en liet unieke datagrafieken zien. Op haar website staan verschillende creatieve grafieken die gegevens op een bijzondere manier presenteren.
 
+### _Spotify Music Genre - The pudding_
+[![Spotify Music Genre - The pudding](https://github.com/Bryan-OF/TechTrack_23-24/assets/112858653/1173f76b-9511-4337-bb06-067294d4acec)](https://pudding.cool/2023/10/genre/)
 
+Deze pagina van The Pudding bevat interactieve grafieken over verschillende muziekgenres, leeftijdsgroepen van gebruikers en regio's. De pagina presenteert gegevens op een unieke manier, waarbij je zelf kunt bepalen hoe snel je door de informatie navigeert. The pudding was ook een spreek bij de Information Design Conference 2023.
 
+### _World's Biggest Data Breaches & Hacks Information is - Information is beautiful_
+[![World's Biggest Data Breaches   Hacks Information is - Information is beautiful](https://github.com/Bryan-OF/TechTrack_23-24/assets/112858653/4ca6e496-7277-470e-b99a-42dab9cd7041)](https://informationisbeautiful.net/visualizations/worlds-biggest-data-breaches-hacks/#bysensitivity)
 
-### Web Application Concept
+Deze pagina toont een Bubble plot van 's werelds grootste Data Breaches & hacks. De grafiek laat duidelijk zien hoe groot de Breaches waren en wanneer ze plaatsvonden. Bovendien kun je hoveren om meer informatie te krijgen en je kunt op elke bubbel klikken om naar de website te gaan waar de informatie vandaan kwam.
