@@ -29,9 +29,21 @@ Omdat ik iets met met games wou doen, ben ik naar API's die daarmee te maken had
 - [RAWG](https://rawg.io/apidocs) - Deze API bied net zoals CheapShark gegevens over videogames, genres, verkooppunten, recensies. Maar met een Login key
 
 ### API findings 
-in terms of (possible) datasets.
+Tijdens het zoeken naar API's om te gebruiken voor mijn project, kwam ik deze Datasets tegen:
+- [Studieschuld blijft toenemen CBS](https://www.cbs.nl/nl-nl/nieuws/2022/37/studieschuld-blijft-toenemen) - De pagina toont verschillende grafieken met interessante en duidelijke informatie. Ik heb deze gegevens gebruikt voor mijn Data Poster.
+- [SteamDB](https://steamdb.info/) - Deze externe database bevat alles over Steam, waaronder historische prijzen, het aantal actieve spelers en spelgegevens.
+- [Google Trends](https://trends.google.com/trends/explore) - Deze dataset bevat alle Google-zoekopdrachten. Je vindt er willekeurige dingen en er zijn veel internetvideo's over ongebruikelijke zoekresultaten.
 
-### Interesting visualizations 
-and why these caught your eye.
+
+### Interesting visualization
+Dit zijn websites die hun datasets op een visueel aantrekkelijke manier presenteren.
+
+### _Kwennie Cheng Website_
+[![Screenshot 2023-11-19 at 01 37 2](https://github.com/Bryan-OF/TechTrack_23-24/assets/112858653/20dc4690-d94a-4c75-bd07-2bf39e12b7fa)](https://www.kwenniecheng.com/)
+
+Kwennie Cheng sprak op de Information Design Conference 2023 en liet unieke datagrafieken zien. Op haar website staan verschillende creatieve grafieken die gegevens op een bijzondere manier presenteren.
+
+
+
 
 ### Web Application Concept
