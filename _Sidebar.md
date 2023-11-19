@@ -4,6 +4,8 @@
 
 **[Week 2: Architecture](https://github.com/Bryan-OF/TechTrack_23-24/wiki/Week-2)**
 
+**[Project Concept](https://github.com/Bryan-OF/TechTrack_23-24/wiki/Web-Application-Concept)**
+
 **[Week 3: Visualisations](https://github.com/Bryan-OF/TechTrack_23-24/wiki/Week-3)**
 
 **[Week 4: Storytelling](https://github.com/Bryan-OF/TechTrack_23-24/wiki/Week-4)**
