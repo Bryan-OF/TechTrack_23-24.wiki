@@ -1,4 +1,22 @@
 ## Maandag 6 Nov:
+Met de start van week 3 zijn we op het middenpunt van onze project en zijn we begonnen met hoe we te werk gaat met D3. D3 is een krachtig hulpmiddel voor datavisualisatie, voor de les van maandag begonnen we met het ontwikkelen van een staafdiagram. 
+
+### D3 Bar Chart + text labels
+(afbeelding van grafiek plaatsen)
+
+
+
+Tijdens de les werd ons uitgelegd over 3 verschillende types van scale van D3 en hoe en wanneer ze gebruik kunnen worden.
+- Continuous -> Continuous
+(afbeelding met voorbeeld code)
+
+- Continuous -> Discrete
+(afbeelding met voorbeeld code)
+
+- Discrete -> Discrete
+(afbeelding met voorbeeld code)
+
+
 
 ## Woensdag 8 Nov: 
 
