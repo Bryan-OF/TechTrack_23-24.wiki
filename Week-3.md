@@ -6,20 +6,25 @@ Met de start van week 3 zijn we op het middenpunt van onze project en zijn we be
 
 Hierbij de uitgewerkte versie van het D3 staafdiagram met tekstlabels. Eerder lukte het me niet om de grafiek werkend te krijgen, dus heb ik de uitgewerkte versie uit de les gebruikt om verder te oefenen.
 
+### Er zijn twee soorten waarden:
+- Continue waarden: Dit is als iets meten met een liniaal. De waarde kan elk getal zijn tussen 0 en 100 zijn.
+
+- Discrete waarden: Dit is hetzelfde als iets sorteren in verschillende bakken of mappen. Een waarde zit in de ene of de andere rij. Je waarden kunnen bijvoorbeeld dagen van de week zijn en geen halve dagen.
+
 Tijdens de les werd ons uitgelegd over 3 verschillende types van scale van D3 en hoe en wanneer ze gebruik kunnen worden.
+
+![Continuous -_ Continuous](https://github.com/Bryan-OF/TechTrack_23-24/assets/112858653/08a2ce9f-4640-4115-86b9-a3f534c4a4f8)
 - Continuous -> Continuous
-(afbeelding met voorbeeld code)
+Dit type schaal zet een doorlopende getallenreeks om in een andere doorlopende rij. Deze schaal wordt vaak gebruikt in situaties waarin de gegevens en de visuele weergave vloeiend zijn en geen vaste stappen bevatten.
 
+![Continuous -_ Discrete](https://github.com/Bryan-OF/TechTrack_23-24/assets/112858653/0ad3c2d4-79f7-41d8-bc4b-7d09c027eeda)
 - Continuous -> Discrete
-(afbeelding met voorbeeld code)
+Deze schaal neemt een doorlopende rij getallen en verdeelt ze in verschillende, afzonderlijke categorieën. 
 
+![Discrete -_ Discrete](https://github.com/Bryan-OF/TechTrack_23-24/assets/112858653/5395d479-3432-4de9-9325-6f47525c1ffb)
 - Discrete -> Discrete
-(afbeelding met voorbeeld code)
-
-
+Bij dit type schaal heb je een beperkte rij gegevens die je toewijst aan een andere rij specifieke outputwaarden.
 
 ## Woensdag 8 Nov: 
 
-## Donderdag 10: Gastles van Robert Spier
-
-Ik heb deze les gemist omdat ik de ervoor ziek was geworden en vrijdag laat wakker was geworden. 
+## Project Voortgang
