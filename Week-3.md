@@ -1,4 +1,4 @@
-## Maandag 6 Nov:
+## Maandag 6 Nov: Scale in D3
 Met de start van week 3 zijn we op het middenpunt van onze project en zijn we begonnen met hoe we te werk gaat met D3. D3 is een krachtig hulpmiddel voor datavisualisatie, voor de les van maandag begonnen we met het ontwikkelen van een staafdiagram. 
 
 ### D3 Bar Chart + text labels
@@ -25,6 +25,8 @@ Deze schaal neemt een doorlopende rij getallen en verdeelt ze in verschillende, 
 - Discrete -> Discrete
 Bij dit type schaal heb je een beperkte rij gegevens die je toewijst aan een andere rij specifieke outputwaarden.
 
-## Woensdag 8 Nov: 
+## Woensdag 8 Nov: D3 FTW
+
+
 
 ## Project Voortgang
