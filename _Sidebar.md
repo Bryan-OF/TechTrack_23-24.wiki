@@ -8,8 +8,6 @@
 
 **[Week 3: Visualisations](https://github.com/Bryan-OF/TechTrack_23-24/wiki/Week-3)**
 
-**[Week 3: Project Voortgang W3](https://github.com/Bryan-OF/TechTrack_23-24/wiki/Project-Voortgang-W3)**
-
 **[Week 4: Storytelling](https://github.com/Bryan-OF/TechTrack_23-24/wiki/Week-4)**
 
 **[Week 5: Advenced](https://github.com/Bryan-OF/TechTrack_23-24/wiki/Week-5)**
