@@ -33,3 +33,11 @@ Vandaag hebben we geleerd over Axes en Ticks. Met Axes en Ticks kun je de schaal
 ![succesful grafiek](https://github.com/Bryan-OF/TechTrack_23-24/assets/112858653/7eda9a7c-b6c4-4803-9cfc-744f31c4e619)
 
 Deze grafiek is heb ik van de pagina [horizontale staafdiagram in d3.js](https://d3-graph-gallery.com/graph/barplot_horizontal.html), die ik nu aan het testen ben. Later zal ik hem aanpassen aan de gegevens die ik wil laten zien.
+
+## Project Voortgang W3
+
+Deze week heb ik me vooral gericht op het toevoegen van grafieken aan mijn componenten. Zoals eerder vermeld in week 3, is het me gelukt om de 'Horizontal Bar Chart' te implementeren in D3.js. Daarnaast heb ik ook een 'Most Basic Line Chart' toegevoegd. Mijn doel is om hier een historische grafiek van te maken zodra ik geschikte API's heb gevonden.
+
+![Concept 2](https://github.com/Bryan-OF/TechTrack_23-24/assets/112858653/ed84e461-f349-4bbf-a28a-426af29b6b9e)
+
+Ik ben van plan om API's te vinden die gebruikt kunnen worden voor Linechart, met als doel het maken van een historische lijngrafiek voor mijn project. Daarnaast wil ik een zoekfunctie maken die deze grafiek per game kan oproepen en zo deze twee grafieken kan weergeven zoals in het voorbeeld is te zien.
