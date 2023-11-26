@@ -1,5 +1,7 @@
-## Maandag 6 Nov: Scale in D3
-Met de start van week 3 zijn we op het middenpunt van onze project en zijn we begonnen met hoe we te werk gaat met D3. D3 is een krachtig hulpmiddel voor datavisualisatie, voor de les van maandag begonnen we met het ontwikkelen van een staafdiagram. 
+## Maandag 6 Nov: Waarom D3
+Met de start van week 3 zijn we op het middenpunt van onze project en zijn we begonnen met hoe we te werk gaat met D3.  
+
+D3.js is een JavaScript-bibliotheek voor het manipuleren van op gegevens gebaseerde Data. D3 maakt het mogelijk om gegevens tot leven te brengen met HTML, SVG en CSS.
 
 ### D3 Bar Chart + text labels
 [![D3 Bar Chart + text labels](https://github.com/Bryan-OF/TechTrack_23-24/assets/112858653/b4bf30c6-b77b-48ce-9526-cdb3e5ab652c)](https://codepen.io/bryan-of/pen/KKJWyYX)
@@ -25,8 +27,9 @@ Deze schaal neemt een doorlopende rij getallen en verdeelt ze in verschillende, 
 - Discrete -> Discrete
 Bij dit type schaal heb je een beperkte rij gegevens die je toewijst aan een andere rij specifieke outputwaarden.
 
-## Woensdag 8 Nov: D3 FTW
+## Woensdag 8 Nov: Scale in D3
+Vandaag hebben we geleerd over Axes en Ticks. Met Axes en Ticks kun je de schaal en categorieën van je gegevens in een staafdiagram duidelijk aangeven. Ze helpen bij het lezen en interpreteren van de gegevens door markeringen en waarden langs de assen weer te geven.
 
+![succesful grafiek](https://github.com/Bryan-OF/TechTrack_23-24/assets/112858653/7eda9a7c-b6c4-4803-9cfc-744f31c4e619)
 
-
-## Project Voortgang
+Deze grafiek is heb ik van de pagina [horizontale staafdiagram in d3.js](https://d3-graph-gallery.com/graph/barplot_horizontal.html), die ik nu aan het testen ben. Later zal ik hem aanpassen aan de gegevens die ik wil laten zien.
