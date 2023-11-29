@@ -92,3 +92,16 @@ In eerste instantie was ik blij met wat ik had gemaakt, maar ik ontdekte al snel
 Ook stonden de prijzen in de barchart niet op volgorde van goedkoop naar duur, maar op volgorde van StoreID. Dit maakte het moeilijk om snel de prijsverschillen te zien.
 
 En als laatste probleem hadden sommige games de prijzen door elkaar staan, waardoor het moeilijk te lezen was. Ik wist dat ik deze dingen moest aanpakken om de barchart beter te maken.
+
+## Hulp bronnen:
+- [Understanding And Using REST APIs](https://www.smashingmagazine.com/2018/01/understanding-using-rest-api/) Om API beter te begrijpen
+- [Strict equality (===)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Strict_equality) Om deze functie beter te begrijpen
+- [parseFloat()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/parseFloat) Om parseFloat beter te begrijpen
+- [Introducing asynchronous JavaScript](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Introducing) Voor extra informatie over Async
+- [Using the Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch) Extra informatie over fetchen
+- [how to use local static images in svelte](https://stackoverflow.com/questions/56895865/how-to-use-local-static-images-in-svelte) Voor het gebruiken van afbeeldingen in Svelte
+- [How to Fix the “Cannot access before initialization” Reference Error in JavaScript](https://plainenglish.io/blog/javascript-cannot-access-before-initialization) Om een "ReferenceError: Cannot access 'name' before initialization" te fixen
+- [how to get first n number of elements from an array](https://stackoverflow.com/questions/34883068/how-to-get-first-n-number-of-elements-from-an-array) Voor onderzoek om mijn code werkend te maken
+- [Components: Props: two-way binding](https://svelte.dev/repl/5352578a0fc646929ca45a2f7f3365eb?version=3.29.4) Svelte voorbeeld
+- [Svelte If-block](https://svelte.dev/examples/if-blocks) Svelte voorbeeld voor onclick
+- [visible, non-interactive elements with an on:click event must be accompanied by an on:keydown, on:keyup, or on:keypress event](https://stackoverflow.com/questions/74974066/visible-non-interactive-elements-with-an-onclick-event-must-be-accompanied-by) Om mijn onclick implementatie te fixen
