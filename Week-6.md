@@ -1,1 +1,3 @@
-week 6 doc
+Deze week is de laatste week van dit project. Op maandag 27 november zijn we begonnen met refactoring, ook wel code refactoring genoemd. Dit houdt in dat we de code vereenvoudigen, de leesbaarheid verbeteren en de onderhoudbaarheid verbeteren.
+
+De rest van de week ben ik vooral bezig geweest met het afmaken van mijn project. Ik liep al achter en doordat ik vorige week ziek was geworden, loop ik nu nog verder achter.
