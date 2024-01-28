@@ -3,7 +3,6 @@
 Bryan Ortiz Franco | Information Design | Tech Track wiki
 
 ![Temporary banner](https://github.com/Bryan-OF/TechTrack_23-24/assets/112858653/b1950a4e-e89b-44de-bb88-c53e661f7e8f)
-(Tijdelijke wiki Banner)
 
 ## Omschrijving:
 Voor het project Information Design Tech-Track heb ik de webapplicatie Game Checker gemaakt.
